@@ -16,7 +16,7 @@ Natural language processing could be a great addition for datepickers because it
 So, you know the what and why, but now you want to know how? well, for my latest project redesigning the Rijksmuseum ticketflow i used [ChronoJS](https://github.com/wanasit/chrono).
 This NLP is a NPM package specifically built for datepickers. Out of the box it comes with english support only, if you want to write something in your own language you'll have to write that yourself. Thankfully, ChronoJS has some relatively easy ways of adjusting the package to your own needs.
 
-**All it takes to parse a date is the following code **
+**All it takes to parse a date is the following code**
 
 `chrono.parseDate('tomorrow');`
 `// Fri Sep 12 2014 12:00:00 GMT-0500 (CDT)`
