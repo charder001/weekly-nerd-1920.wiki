@@ -18,10 +18,31 @@ This NLP is a NPM package specifically built for datepickers. Out of the box it 
 
 **All it takes to parse a date is the following code**
 
-`chrono.parseDate('tomorrow');`
-`// Fri Sep 12 2014 12:00:00 GMT-0500 (CDT)`
+    var christmasParser = new chrono.Parser();
 
-**To write your own input and couple these to an already existing input, you can use the following code**
+    // Provide search pattern
+    christmasParser.pattern = function () { return /Christmas/i; };
 
+    // This function will be called when matched pattern is found
+    christmasParser.extract = function(text, ref, match, opt) { 
+    
+    // Return a parsed result, that is 25 December
+    return new chrono.ParsedResult({
+        ref: ref,
+        text: match[0],
+        index: match.index,
+        start: {    
+            day: 25, 
+            month: 12, 
+        }
+    });
+    };
 
-## Code examples
+    // Create a new custom Chrono. The initial pipeline 'option' can also be specified as 
+    // - new chrono.Chrono(exports.options.strictOption())
+    // - new chrono.Chrono(exports.options.casualOption())
+    var custom = new chrono.Chrono();
+    custom.parsers.push(christmasParser);
+
+    custom.parseDate("I'll arrive at 2.30AM on Christmas night");
+    // Wed Dec 25 2013 02:30:00 GMT+0900 (JST)
