@@ -11,5 +11,17 @@ Natural languange processing, like the name suggests, is a more natural way of i
 Think of the first programmers, they had to speak the computers language, entering punch cards containing code to communicate with the first computers 70 years ago, now we have all these amazing new tools and ways to interact with our devices, opening up new opportunities and opening up to a whole new audience.
 
 ## NLP and datepickers
+Natural language processing could be a great addition for datepickers because it allows people who are unable to navigate a traditional datepicker to select a date with much greater ease. It also allows for an actual voice driven implementation of a datepicker in your ticketflow!
+
+So, you know the what and why, but now you want to know how? well, for my latest project redesigning the Rijksmuseum ticketflow i used [ChronoJS](https://github.com/wanasit/chrono).
+This NLP is a NPM package specifically built for datepickers. Out of the box it comes with english support only, if you want to write something in your own language you'll have to write that yourself. Thankfully, ChronoJS has some relatively easy ways of adjusting the package to your own needs.
+
+**All it takes to parse a date is the following code **
+
+`chrono.parseDate('tomorrow');`
+`// Fri Sep 12 2014 12:00:00 GMT-0500 (CDT)`
+
+**To write your own input and couple these to an already existing input, you can use the following code**
+
 
 ## Code examples
