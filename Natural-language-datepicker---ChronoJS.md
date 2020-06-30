@@ -18,6 +18,12 @@ This NLP is a NPM package specifically built for datepickers. Out of the box it 
 
 **All it takes to parse a date is the following code**
 
+    chrono.parseDate('An appointment on Sep 12-13');
+    // Fri Sep 12 2014 12:00:00 GMT-0500 (CDT)
+ 
+
+**To add your own input processing**
+
     var christmasParser = new chrono.Parser();
 
     // Provide search pattern
@@ -47,6 +53,7 @@ This NLP is a NPM package specifically built for datepickers. Out of the box it 
     custom.parseDate("I'll arrive at 2.30AM on Christmas night");
     // Wed Dec 25 2013 02:30:00 GMT+0900 (JST)
 
+This piece of code allows you to couple your own inputs to already supported inputs, in this example, it takes the input "christmas" and couples it to the 25th of december this year.
 Using this, i was able to add a lot of functionality in dutch, instead of just supporting english.
 
 Chrono supports a lot more, the documentation isn't great but it's definitely a powerful tool which you need to try out of you have an interest in NLP.
