@@ -37,3 +37,5 @@ This ties in to smart presets. For example, for my ticketflow project we made us
 
 6. Reduce the amount of imfo a user has to remember
 Keep track of things the user has already entered, and show this. This will alleviate stress from the user because they have to remember less and know what steps they have already completed.
+
+**If done correctly, you should now have a much friendlier site which leads people through your flow much more easily!**
